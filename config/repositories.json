@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "repositories": [
+    {
+      "name": "UI",
+      "path": "life-track-ui",
+      "remoteName": "origin",
+      "remote": "https://github.com/prahalad17/life-track-ui.git",
+      "branch": "main",
+      "upstream": "origin/main",
+      "syncEnabled": true,
+      "branchVerification": "local-upstream-observed; remote state not freshly verified"
+    },
+    {
+      "name": "EMS",
+      "path": "execution-management-service",
+      "remoteName": "origin",
+      "remote": "https://github.com/prahalad17/execution-management-service.git",
+      "branch": "release/V1",
+      "upstream": "origin/release/V1",
+      "syncEnabled": true,
+      "branchVerification": "local-upstream-observed; remote state not freshly verified"
+    },
+    {
+      "name": "GMS",
+      "path": "goal-management-service",
+      "remoteName": "origin",
+      "remote": "https://github.com/prahalad17/goal-management-service.git",
+      "branch": "master",
+      "upstream": "origin/master",
+      "syncEnabled": true,
+      "branchVerification": "local-upstream-observed; remote state not freshly verified"
+    },
+    {
+      "name": "PLTS",
+      "path": "life-tracking-system",
+      "remoteName": "origin",
+      "remote": "https://github.com/prahalad17/life-tracking-system.git",
+      "branch": "master",
+      "upstream": "origin/master",
+      "syncEnabled": true,
+      "branchVerification": "local-upstream-observed; remote state not freshly verified"
+    },
+    {
+      "name": "Infrastructure",
+      "path": "life-track-infra",
+      "remoteName": "origin",
+      "remote": "https://github.com/prahalad17/life-track-infra.git",
+      "branch": null,
+      "upstream": null,
+      "syncEnabled": false,
+      "branchVerification": "pending; local main is unborn and remote branch state is unknown"
+    }
+  ]
+}
